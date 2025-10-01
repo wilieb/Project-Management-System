@@ -69,8 +69,8 @@ export default function Auth() {
   };
 
   return (
-    <div className="min-h-screen min-w-sceen bg-gradient-to-br from-pink-50 via-white to-blue-50 flex items-center justify-center p-4 m-0">
-      <div className="w-full max-w-6xl bg-white rounded-2xl shadow-2xl overflow-hidden flex">
+    <div className="min-h-screen min-w-sceen bg-gradient-to-br from-pink-50 via-cream to-blue-50 flex items-center justify-center p-4 m-0">
+      <div className="w-full max-w-6xl bg-white rounded-2xl shadow-lg overflow-hidden flex">
         <div className="hidden md:block md:w-1/2 relative">
           <img
             src="photo-1522071820081-009f0129c71c.jpeg"
