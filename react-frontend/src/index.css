@@ -1,0 +1,20 @@
+@import "@fontsource/red-hat-display/400.css";
+@import "@fontsource/red-hat-display/500.css";
+@import "@fontsource/red-hat-display/600.css";
+@import "@fontsource/red-hat-display/700.css";
+
+@import "tailwindcss";
+
+:root {
+  font-family: "Red Hat Display", system-ui, sans-serif;
+  --bg: #F5F5F5;
+  --fg: #2B2C50;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--fg);
+  min-width: 320px;
+  min-height: 100vh;
+}
